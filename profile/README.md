@@ -39,9 +39,9 @@ Most Open Mission projects use OSI-approved open-source licenses (`MIT` or `GPL-
 
 We welcome developers, designers, translators, writers, testers, and church media volunteers.
 
-- Read our [Contributing Guide](./.github/CONTRIBUTING.md) before opening pull requests.
-- Follow our [Code of Conduct](./.github/CODE_OF_CONDUCT.md) in all community spaces.
-- Never open public issues for vulnerabilities — see our [Security Policy](./.github/SECURITY.md).
+- Read our [Contributing Guide](https://github.com/open-mission/.github/blob/main/CONTRIBUTING.md) before opening pull requests.
+- Follow our [Code of Conduct](https://github.com/open-mission/.github/blob/main/CODE_OF_CONDUCT.md) in all community spaces.
+- Never open public issues for vulnerabilities — see our [Security Policy](https://github.com/open-mission/.github/blob/main/SECURITY.md).
 
 ## Maintainers & Contact
 

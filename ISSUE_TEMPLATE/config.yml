@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open Mission Organization
+    url: https://github.com/open-mission
+    about: Browse all Open Mission repositories and project information.
+  - name: Security Vulnerability Report
+    url: mailto:contact.openmission@gmail.com
+    about: Do not open public issues for security vulnerabilities — report privately by email or via the repository Security tab.
